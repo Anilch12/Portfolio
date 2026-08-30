@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build-check/
+build-verify/
+.review/
+*.log
+.DS_Store
