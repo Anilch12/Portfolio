@@ -1,259 +1,228 @@
 {
   "site": {
-    "brand": "ANIL.CH",
     "name": "Anil Ch",
-    "email": "anilch5199@gmail.com",
-    "location": "Hyderabad, Telangana, India",
-    "shortLocation": "Hyderabad, India",
-    "resumePath": "/Anil_Ch_Resume.pdf",
     "role": "Frontend Developer",
-    "currentRole": "Software Developer",
-    "company": "Nexgile Technologies"
+    "email": "anilch5199@gmail.com",
+    "phone": "+91 6300857548",
+    "location": "Hyderabad, India",
+    "resumePath": "/Anil_Ch_Resume.pdf",
+    "portrait": "/assets/anil-ch.jpg"
   },
   "navigation": [
-    { "label": "Home", "href": "#home" },
-    { "label": "About", "href": "#about" },
-    { "label": "Expertise", "href": "#expertise" },
-    { "label": "Work", "href": "#work" },
-    { "label": "Experience", "href": "#experience" }
+    {
+      "label": "Work",
+      "href": "#work"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Toolkit",
+      "href": "#expertise"
+    },
+    {
+      "label": "Experience",
+      "href": "#experience"
+    }
   ],
   "hero": {
-    "kickerName": "ANIL CH",
-    "kickerRole": "Frontend Developer",
-    "title": "Clear interfaces for",
-    "titleAccent": "complex products.",
-    "description": "I turn data-heavy workflows into responsive, maintainable React experiences—built for real users and production teams.",
-    "primaryAction": { "label": "View selected work", "href": "#work" },
-    "secondaryAction": { "label": "Download résumé" },
-    "technologies": ["React.js", "TypeScript", "REST APIs", "Data visualisation"],
+    "eyebrow": "FRONTEND DEVELOPER & CREATIVE PROBLEM SOLVER",
+    "greeting": "Hey, I'm Anil.",
+    "headline": ["Thoughtful code.", "Remarkable", "experiences."],
+    "description": "I bring ideas to life through responsive interfaces, thoughtful interactions, and a little attention to every detail.",
+    "primaryAction": "Explore my work",
+    "secondaryAction": "Let's talk",
+    "availability": "Open to new opportunities",
     "metrics": [
-      { "value": "3.9 yrs", "label": "Professional experience" },
-      { "value": "6+", "label": "Enterprise products" }
-    ],
-    "profile": {
-      "label": "PROFILE / 2026",
-      "status": "OPEN TO OPPORTUNITIES",
-      "currentLabel": "Current role",
-      "role": "Software Developer",
-      "company": "Nexgile Technologies",
-      "locationLabel": "Based in",
-      "location": "Hyderabad, India",
-      "focusLabel": "Focus",
-      "focus": "Enterprise React",
-      "image": "/assets/anil-ch.jpg",
-      "imageAlt": "Anil Ch"
-    },
-    "scrollLabel": "SCROLL"
-  },
-  "about": {
-    "watermark": "ABOUT",
-    "kicker": "About me",
-    "title": "Frontend craft,",
-    "titleAccent": "product thinking.",
-    "summary": "I care about the entire product experience—not only the component in front of me.",
-    "lead": "I build dependable React experiences for",
-    "leadAccent": "complex, data-driven workflows.",
-    "paragraphs": [
-      "My work covers reusable UI systems, operational dashboards, workflow-driven interfaces, data visualisation, and reliable backend service integration.",
-      "I work closely with design, backend, QA, and business teams to turn requirements into production-ready features that remain clear and maintainable."
-    ],
-    "principlesTitle": "How I approach the work",
-    "principlesLabel": "THREE PRINCIPLES",
-    "principles": [
-      { "number": "01", "title": "Clarity first", "description": "Make complex tasks feel obvious to the person using them." },
-      { "number": "02", "title": "Built to scale", "description": "Create reusable systems that stay maintainable as products grow." },
-      { "number": "03", "title": "Shared ownership", "description": "Collaborate early and carry quality through to release." }
+      {
+        "value": "~4",
+        "label": "Years of experience"
+      },
+      {
+        "value": "12+",
+        "label": "Transit agencies supported"
+      },
+      {
+        "value": "React",
+        "label": "At the heart of my stack"
+      }
     ]
   },
-  "expertise": {
-    "kicker": "What I bring",
-    "title": "What I build and improve.",
-    "intro": "I work across the frontend lifecycle—from shaping component systems to connecting production APIs and refining the user experience.",
-    "capabilities": [
+  "marquee": [
+    "REACT.JS",
+    "TYPESCRIPT",
+    "RESPONSIVE DESIGN",
+    "INTERACTIVE EXPERIENCES",
+    "REST APIs",
+    "UI ENGINEERING"
+  ],
+  "work": {
+    "eyebrow": "01 / SELECTED WORK",
+    "title": "Built with purpose.",
+    "description": "A selection of the products I've helped build — turning complex workflows into interfaces that feel simple.",
+    "note": "Interface concepts illustrating my work. Original client screens are not displayed.",
+    "projects": [
+      {
+        "id": "transdash",
+        "number": "01",
+        "name": "TransDASH",
+        "category": "TRANSIT & DATA VISUALIZATION",
+        "description": "Making national transit reporting clearer, one workflow at a time.",
+        "summary": "A national transit performance dashboard for USDOT/FTA. I built React interfaces for quarterly data submission and reconciliation, supporting reporting workflows for more than 12 transit agencies.",
+        "tags": ["React.js", "REST APIs", "Data visualization"],
+        "details": [
+          "Built interfaces for quarterly data submission and reconciliation across agency reporting workflows.",
+          "Connected data-driven UI components to REST APIs.",
+          "Refactored legacy rendering logic and used Codex to support prototyping and debugging."
+        ],
+        "role": "Frontend development",
+        "company": "Nexgile Technologies",
+        "accent": "lime"
+      },
+      {
+        "id": "aeronex",
+        "number": "02",
+        "name": "AeroNex",
+        "category": "MANUFACTURING & OPERATIONS",
+        "description": "A connected workspace for the people who keep production moving.",
+        "summary": "A React and TypeScript manufacturing portal combining interactive dashboards, scheduling, and workflow-driven components in one operational workspace.",
+        "tags": ["React.js", "TypeScript", "ECharts", "FullCalendar"],
+        "details": [
+          "Created interactive charts, calendar views, and PDF reports.",
+          "Built reusable modules for task management, file handling, and collaboration.",
+          "Integrated REST APIs and state management patterns for operational data and user interactions."
+        ],
+        "role": "Frontend development",
+        "company": "Nexgile Technologies",
+        "accent": "lavender"
+      },
+      {
+        "id": "commerce",
+        "number": "03",
+        "name": "E-commerce experience",
+        "category": "COMMERCE & RESPONSIVE WEB",
+        "description": "From the first search to the shopping cart. A smoother way to shop.",
+        "summary": "A responsive shopping experience with product listings, search, and cart interactions, built with HTML, CSS, and JavaScript.",
+        "tags": ["JavaScript", "HTML & CSS", "REST APIs"],
+        "details": [
+          "Developed responsive product listings, search, and shopping cart interactions.",
+          "Integrated APIs for product data, authentication, and cart functionality.",
+          "Optimized rendering, asset loading, and code structure for performance and maintainability."
+        ],
+        "role": "Frontend development",
+        "company": "Nexgile Technologies",
+        "accent": "peach"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "02 / A LITTLE ABOUT ME",
+    "title": "A developer's mind.",
+    "titleAccent": "An eye for the details.",
+    "paragraphs": [
+      "I'm Anil, a frontend developer based in Hyderabad. For nearly four years, I've been building interfaces that help people make sense of data, manage their work, and get things done.",
+      "My sweet spot is where clear design meets dependable engineering. From reusable React components to interactive dashboards, I care about how things work just as much as how they look."
+    ],
+    "principles": [
+      "Thoughtful interfaces",
+      "Reusable by design",
+      "Built for real people"
+    ],
+    "photoCaption": "The person behind the pixels."
+  },
+  "toolkit": {
+    "eyebrow": "03 / MY TOOLKIT",
+    "title": "The right tools.",
+    "titleAccent": "The extra mile.",
+    "description": "A practical stack, a curious mindset, and a focus on shipping work that holds up.",
+    "groups": [
       {
         "number": "01",
-        "icon": "monitor",
-        "title": "Frontend product development",
-        "description": "Responsive, accessible React interfaces shaped around real user workflows and business goals.",
-        "tags": ["Responsive UI", "Accessibility", "React"]
+        "icon": "code",
+        "name": "Frontend foundations",
+        "description": "The building blocks of every great interface.",
+        "skills": [
+          "React.js",
+          "TypeScript",
+          "JavaScript (ES6+)",
+          "HTML5",
+          "CSS3"
+        ]
       },
       {
         "number": "02",
-        "icon": "blocks",
-        "title": "Scalable UI architecture",
-        "description": "Reusable component systems and clean frontend patterns that keep complex products maintainable.",
-        "tags": ["Components", "Architecture", "TypeScript"]
+        "icon": "layers",
+        "name": "Interface & interaction",
+        "description": "Consistent systems. Considered details.",
+        "skills": [
+          "Material UI",
+          "Bootstrap",
+          "Sass / SCSS",
+          "Responsive design",
+          "Reusable components"
+        ]
       },
       {
         "number": "03",
-        "icon": "route",
-        "title": "API & workflow integration",
-        "description": "Reliable data-driven experiences connecting REST services, validation, authentication, and state.",
-        "tags": ["REST APIs", "Authentication", "State"]
+        "icon": "chart",
+        "name": "Data, brought to life",
+        "description": "Turning information into understanding.",
+        "skills": [
+          "Chart.js",
+          "D3.js",
+          "ECharts",
+          "FullCalendar",
+          "RxJS",
+          "jsPDF"
+        ]
       },
       {
         "number": "04",
-        "icon": "zap",
-        "title": "Performance & refinement",
-        "description": "Cross-browser polish, rendering improvements, and thoughtful interactions that make products feel fast.",
-        "tags": ["Performance", "Cross-browser", "UX polish"]
-      }
-    ],
-    "toolkit": {
-      "kicker": "Toolkit",
-      "title": "Core technologies",
-      "description": "A practical stack for building, integrating, and shipping production interfaces.",
-      "groups": [
-        {
-          "label": "Frontend",
-          "icon": "braces",
-          "skills": ["React.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Bootstrap", "Material UI"]
-        },
-        {
-          "label": "Data & visualisation",
-          "icon": "chart",
-          "skills": ["Chart.js", "D3.js", "ECharts", "FullCalendar", "jsPDF", "Data-driven UI"]
-        },
-        {
-          "label": "Engineering",
-          "icon": "workflow",
-          "skills": ["REST APIs", "RxJS", "Reusable components", "Responsive design", "Performance"]
-        },
-        {
-          "label": "Tools & delivery",
-          "icon": "server",
-          "skills": ["Git", "GitHub", "Docker", "JWT", "OAuth2", "CORS", "Codex AI"]
-        }
-      ]
-    }
-  },
-  "work": {
-    "kicker": "Selected work",
-    "title": "Selected product work.",
-    "intro": "Enterprise products delivered at Nexgile Technologies across transit, manufacturing, energy, legal, and telecom domains.",
-    "visualNote": "Representative product visuals",
-    "projectLabel": "PROJECT",
-    "projects": [
-      {
-        "index": "01",
-        "title": "TransDASH",
-        "eyebrow": "National transit performance platform",
-        "description": "A full-stack quarterly data-collection and KPI reporting workflow supporting 12+ transit agencies and mapping more than 600 performance measures.",
-        "impact": ["Secure one-time submission flows", "Validation, reconciliation & review", "150+ automated tests"],
-        "technologies": ["React.js", "FastAPI", "PostgreSQL", "Docker"],
-        "variant": "transit",
-        "visualLabel": "DATA OPERATIONS",
-        "visual": { "sidebarLabel": "TD", "title": "Quarterly overview", "period": "2026 · Q2" }
-      },
-      {
-        "index": "02",
-        "title": "AeroNex",
-        "eyebrow": "Manufacturing operations portal",
-        "description": "Responsive dashboards, scheduling, reporting, file handling, and collaboration workflows for a modern manufacturing environment.",
-        "impact": ["Interactive dashboards", "Scheduling workflows", "PDF & chart reporting"],
-        "technologies": ["React.js", "TypeScript", "RxJS", "ECharts"],
-        "variant": "aero",
-        "visualLabel": "MANUFACTURING",
-        "visual": { "title": "AERONEX / OPS", "status": "LIVE STATUS", "gaugeValue": "87", "gaugeUnit": "%" }
-      },
-      {
-        "index": "03",
-        "title": "Enterprise Product Suite",
-        "eyebrow": "Energy, legal & telecom experiences",
-        "description": "A collection of modular, API-connected interfaces delivered across Synergy, JurisMind, and CogniPay with a focus on clarity and maintainability.",
-        "impact": ["Modular React components", "Real-time data exchange", "Chart-based reporting"],
-        "technologies": ["React.js", "TypeScript", "Material UI", "Chart.js"],
-        "variant": "suite",
-        "visualLabel": "MULTI-DOMAIN",
-        "visual": {
-          "cards": [
-            { "icon": "globe", "label": "Energy", "className": "card-one" },
-            { "icon": "shield", "label": "Compliance", "className": "card-two" },
-            { "icon": "chart", "label": "Analytics", "className": "card-three" }
-          ]
-        }
+        "icon": "terminal",
+        "name": "Build, connect, refine",
+        "description": "From the first commit to the final polish.",
+        "skills": [
+          "REST APIs",
+          "Git",
+          "State management",
+          "Performance optimization",
+          "Codex",
+          "Claude Code",
+          "Gemini CLI"
+        ]
       }
     ]
   },
   "experience": {
-    "kicker": "Experience",
-    "title": "Four years of product delivery.",
-    "intro": "Frontend-focused engineering across enterprise React applications, with full-stack ownership on TransDASH.",
-    "companyPeriod": "Oct 2022 — Present",
+    "eyebrow": "04 / THE JOURNEY",
+    "title": "Experience that adds up.",
     "company": "Nexgile Technologies",
-    "items": [
-      {
-        "period": "May 2026 — Present",
-        "title": "TransDASH",
-        "company": "Nexgile Technologies",
-        "summary": "Full-stack ownership of a national transit performance and quarterly reporting platform.",
-        "tags": ["React.js", "FastAPI", "PostgreSQL"]
-      },
-      {
-        "period": "Dec 2025 — Apr 2026",
-        "title": "AeroNex",
-        "company": "Nexgile Technologies",
-        "summary": "Built responsive manufacturing dashboards, scheduling tools, visualisations, and reports.",
-        "tags": ["TypeScript", "RxJS", "ECharts"]
-      },
-      {
-        "period": "Mar 2024 — Nov 2025",
-        "title": "Synergy · JurisMind · CogniPay",
-        "company": "Nexgile Technologies",
-        "summary": "Delivered reusable interfaces across energy, compliance, telecom, and media products.",
-        "tags": ["React.js", "REST APIs", "Chart.js"]
-      },
-      {
-        "period": "Oct 2022 — Feb 2024",
-        "title": "Web Portals & E-commerce",
-        "company": "Nexgile Technologies",
-        "summary": "Created responsive web portals and commerce flows with shared frontend patterns.",
-        "tags": ["JavaScript", "HTML5", "CSS3"]
-      }
+    "role": "Associate Software Developer",
+    "period": "Oct 2022 — Aug 2026",
+    "description": "Nearly four years of building and refining production interfaces, collaborating with designers, backend developers, and QA to bring frontend features to life.",
+    "highlights": [
+      "Transit reporting and data reconciliation with TransDASH.",
+      "Manufacturing dashboards and operational workflows with AeroNex.",
+      "Responsive e-commerce experiences and reusable business web portals."
     ],
     "education": {
-      "label": "Education",
-      "degree": "B.Tech — Computer Science",
-      "institution": "Chebrolu Engineering College",
-      "period": "2017 — 2021"
+      "degree": "B.Tech in Computer Science",
+      "school": "Chebrolu Engineering College",
+      "year": "2021"
     }
   },
   "contact": {
-    "kicker": "Contact",
-    "title": "Let's build something useful.",
-    "description": "Have a product challenge, frontend role, or collaboration in mind? I'd be glad to hear about it.",
-    "availability": "Open to meaningful opportunities",
-    "directLabel": "Direct contact",
-    "directTitle": "Start a conversation.",
-    "responseTime": "I usually respond within one or two working days.",
-    "emailLabel": "Email me directly",
-    "form": {
-      "nameLabel": "Your name",
-      "namePlaceholder": "John Carter",
-      "emailLabel": "Email address",
-      "emailPlaceholder": "john@company.com",
-      "messageLabel": "Tell me about your project",
-      "messagePlaceholder": "What are you looking to build?",
-      "submitLabel": "Send a message",
-      "submittingLabel": "Opening your email app",
-      "responseNote": "Usually replies within 1–2 days",
-      "subjectPrefix": "Portfolio enquiry from"
-    }
+    "eyebrow": "05 / WHAT'S NEXT?",
+    "title": "Good things start",
+    "titleAccent": "with a conversation.",
+    "description": "Have an interesting project or a frontend opportunity? I'd love to hear what you're working on.",
+    "emailLabel": "Drop me a line",
+    "copyLabel": "Copy email",
+    "copiedLabel": "Email copied"
   },
   "footer": {
-    "tagline": "Designing the clear path through complex products.",
-    "backToTop": "Back to top",
-    "copyrightSuffix": "Anil Ch. Built with React & Bootstrap."
-  },
-  "ui": {
-    "navCta": "Let's talk",
-    "mainNavigation": "Main navigation",
-    "openNavigation": "Open navigation",
-    "closeNavigation": "Close navigation",
-    "skipToContent": "Skip to content",
-    "backToHome": "Anil Ch, home",
-    "scrollToAbout": "Scroll to about section",
-    "downloadResume": "Download Anil's resume",
-    "emailAnil": "Email Anil"
+    "tagline": "Made with care. Built with React.",
+    "backToTop": "Back to top"
   }
 }
